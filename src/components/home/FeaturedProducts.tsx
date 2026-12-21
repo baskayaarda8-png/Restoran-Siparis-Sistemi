@@ -28,7 +28,7 @@ export function FeaturedProducts() {
               Öne Çıkan İmza Lezzetler
             </h2>
             <p className="text-sm sm:text-base text-neutral-600 mt-2 max-w-xl">
-              Gusto mutfağının en çok sevilen ve şefimizin titizlikle hazırladığı popüler tatları.
+              Afiyetle mutfağının en çok sevilen ve şefimizin titizlikle hazırladığı popüler tatları.
             </p>
           </div>
           <Link

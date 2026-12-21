@@ -130,7 +130,7 @@ export const PRODUCTS: Product[] = [
   // ================= 1. KAHVALTI =================
   {
     id: "prod-kahvalti-1",
-    name: "BVC Lüks Serpme Köy Kahvaltısı (Kişi Başı 500 ₺)",
+    name: "Afiyetle Lüks Serpme Köy Kahvaltısı (Kişi Başı 500 ₺)",
     description: "Kişi başı 500 ₺. Zengin ve doyumsuz gurme köy sofrası: Ezine beyaz peyniri, eski Kars kaşarı, İzmir tulumu, Çeçil peyniri, manda kaymağı ve Datça çam balı, organik ev yapımı vişne ve incir reçeli, Nutella, Hatay kırma yeşil ve Gemlik sele siyah zeytin, sahanda tereyağlı kasap sucuklu köy yumurtası, çıtır sıcak pişi sepeti, fırından sigara böreği, baharatlı patates kızartması, ızgara hellim peyniri, Çengelköy salatalık, Çanakkale salkım domates, taze nane ve termosla sınırsız taze demlenmiş Rize çayı.",
     price: 500,
     originalPrice: 550,
@@ -477,7 +477,7 @@ export const PRODUCTS: Product[] = [
   // ================= 3. BURGERLER (Özelleştirilebilir: Ekstra Et & Sos) =================
   {
     id: "prod-burger-1",
-    name: "BVC Wagyu & Truffle Burger",
+    name: "Afiyetle Wagyu & Truffle Burger",
     description: "200g kuru dinlendirilmiş Wagyu dana köfte, taze siyah trüf püresi, eritilmiş olgun İngiliz cheddar, karamelize arpacık soğan ve altın brioche ekmeği.",
     price: 420,
     originalPrice: 470,
@@ -550,7 +550,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "prod-burger-5",
     name: "Double Çedar Smash Burger",
-    description: "2x100g ızgara dökümde preslenmiş çıtır kenarlı dana köfte, duble eritilmiş Amerikan çedar, tatlı karamelize soğan, çıtır kornişon turşu ve BVC imza burger sosu.",
+    description: "2x100g ızgara dökümde preslenmiş çıtır kenarlı dana köfte, duble eritilmiş Amerikan çedar, tatlı karamelize soğan, çıtır kornişon turşu ve Afiyetle imza burger sosu.",
     price: 370,
     categoryId: "burgerler",
     image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=450&q=75",
@@ -659,7 +659,7 @@ export const PRODUCTS: Product[] = [
   // ================= 4. PİZZALAR =================
   {
     id: "prod-pizza-1",
-    name: "BVC Tartufo & Bresaola Pizza",
+    name: "Afiyetle Tartufo & Bresaola Pizza",
     description: "San Marzano domates sosu, Fior di Latte mozzarella, İtalyan dana bresaola dilimleri, yabani roka, parmesan ve beyaz trüf yağı.",
     price: 450,
     originalPrice: 490,
@@ -1001,7 +1001,7 @@ export const PRODUCTS: Product[] = [
   // ================= 6. KEBAPLAR =================
   {
     id: "prod-kebap-1",
-    name: "BVC İmza Köz Patlıcanlı Ali Nazik",
+    name: "Afiyetle İmza Köz Patlıcanlı Ali Nazik",
     description: "Meşe kömüründe közlenmiş sarımsaklı süzme yoğurtlu patlıcan ezmesi, üzerinde dinlendirilmiş lokum kuzu kuşbaşı ve tereyağı köpüğü.",
     price: 490,
     originalPrice: 530,
@@ -1071,7 +1071,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "prod-kebap-5",
-    name: "BVC Fıstıklı Saray Kebabı",
+    name: "Afiyetle Fıstıklı Saray Kebabı",
     description: "Özel Antep boz fıstıklarıyla zırhta yoğrulmuş birinci sınıf kuzu eti kebabı, tereyağlı tırnak pide üzerinde közlenmiş sarımsak ve süzme yoğurt eşliğinde.",
     price: 520,
     originalPrice: 560,
@@ -1156,7 +1156,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "prod-kebap-10",
-    name: "BVC Karışık Kebap Ziyafet Tabağı",
+    name: "Afiyetle Karışık Kebap Ziyafet Tabağı",
     description: "Tek tabakta muazzam şölen: Zırh Adana kebap, körpe kuzu şiş, marine tavuk pirzola, kuzu külbastı, çıtır fındık lahmacun, közlenmiş sebzeler ve siyez bulgur pilavı.",
     price: 680,
     originalPrice: 750,
@@ -1415,7 +1415,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "prod-ana-5",
-    name: "BVC Çökertme Kebabı & Çıtır Kibrit Patates",
+    name: "Afiyetle Çökertme Kebabı & Çıtır Kibrit Patates",
     description: "Özel marine edilmiş jülyen dana bonfile şeritleri, çıtır altın sarısı kibrit patates yatağında, sarımsaklı tava süzme yoğurdu ve köpüklü Halep tereyağı.",
     price: 495,
     categoryId: "ana-yemekler",
@@ -1805,7 +1805,7 @@ export const PRODUCTS: Product[] = [
   // ================= 10. SALATALAR =================
   {
     id: "prod-salata-1",
-    name: "BVC Burrata & Yabani Roka Salatası",
+    name: "Afiyetle Burrata & Yabani Roka Salatası",
     description: "Taze manda burrata peyniri, salkım kiraz domatesler, yabani roka yaprakları, çam fıstığı, nar ekşisi havyarı ve trüflü balsamik glaze.",
     price: 340,
     categoryId: "salatalar",
@@ -2300,7 +2300,7 @@ export const PRODUCTS: Product[] = [
   // ================= 13. KOKTEYLLER & MOCKTAIL (10 ÇEŞİT) =================
   {
     id: "prod-kokteyl-1",
-    name: "BVC Passion & Mango Sunset Mocktail",
+    name: "Afiyetle Passion & Mango Sunset Mocktail",
     description: "Çarkıfelek meyvesi püresi, mango nektarı, taze nane yaprakları, misket limonu, gazoz ve buzlu artisan kokteyl sunumu.",
     price: 150,
     originalPrice: 175,
@@ -2486,7 +2486,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "prod-kahve-2",
-    name: "BVC Single Origin Cold Brew",
+    name: "Afiyetle Single Origin Cold Brew",
     description: "Etiyopya Yirgacheffe çekirdeklerinden 18 saat boyunca damla damla soğuk demlenmiş meyvemsi artisan kahve.",
     price: 125,
     categoryId: "kahveler",
@@ -2631,14 +2631,14 @@ export const PRODUCTS: Product[] = [
 ];
 
 export const RESTAURANT_INFO = {
-  name: "BVC",
-  fullName: "BVC Fine Dining, Sushi & Gurme Restoran",
+  name: "Afiyetle",
+  fullName: "Afiyetle Fine Dining, Sushi & Gurme Restoran",
   tagline: "Sushi, Taş Fırın, Kömür Ateşi & Artisan Mutfak",
   description:
-    "BVC, Ankara Bağlıca'da geleneksel ocakbaşı zanaatını, taze sushi sanatı, İtalyan makarnaları ve modern dünya mutfağıyla buluşturan seçkin bir fine dining lezzet durağıdır. Zengin menümüz, kişiselleştirilebilir gurme burgerlerimiz ve taze artisan içeceklerimizle sofranıza değer katıyoruz.",
+    "Afiyetle, Ankara Bağlıca'da geleneksel ocakbaşı zanaatını, taze sushi sanatı, İtalyan makarnaları ve modern dünya mutfağıyla buluşturan seçkin bir fine dining lezzet durağıdır. Zengin menümüz, kişiselleştirilebilir gurme burgerlerimiz ve taze artisan içeceklerimizle sofranıza değer katıyoruz.",
   phone: "+90 (312) 666 28 28",
   whatsapp: "+90 (532) 666 28 28",
-  email: "siparis@bvcrestoran.com",
+  email: "siparis@afiyetlerestoran.com",
   address: "Bağlıca Mah. Hilal Cad. No: 18, Etimesgut / Ankara",
   city: "Ankara",
   district: "Bağlıca / Etimesgut",
@@ -2682,12 +2682,12 @@ export const TESTIMONIALS = [
 export const SPECIAL_OFFERS = [
   {
     id: "offer-1",
-    title: "BVC Şefin Gurme Ziyafeti",
+    title: "Afiyetle Şefin Gurme Ziyafeti",
     subtitle: "2 Kişilik Lüks Tadım Menüsü",
-    description: "Dragon Flame Roll (8 Parça) + BVC Wagyu Burger + Trüflü Tagliatelle + 2 Passion Mocktail ve San Sebastian ikramımız!",
+    description: "Dragon Flame Roll (8 Parça) + Afiyetle Wagyu Burger + Trüflü Tagliatelle + 2 Passion Mocktail ve San Sebastian ikramımız!",
     discountText: "%25 İndirim",
-    badge: "BVC Gurme Seçki",
-    code: "BVC25",
+    badge: "Afiyetle Gurme Seçki",
+    code: "AFIYETLE25",
     image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=500&q=75",
   },
   {

@@ -14,7 +14,7 @@ export function AboutSection() {
             <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
               <Image
                 src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80"
-                alt="BVC Şef Mutfak"
+                alt="Afiyetle Şef Mutfak"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover object-center"
@@ -25,7 +25,7 @@ export function AboutSection() {
             <div className="hidden sm:block absolute -bottom-8 -right-8 w-60 h-60 rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
               <Image
                 src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=500&q=80"
-                alt="BVC Taze Sushi Sanatı"
+                alt="Afiyetle Taze Sushi Sanatı"
                 fill
                 sizes="250px"
                 className="object-cover object-center"
@@ -34,8 +34,8 @@ export function AboutSection() {
 
             {/* Floating Experience Badge */}
             <div className="absolute top-6 left-6 bg-neutral-950 text-white p-4 rounded-2xl shadow-xl flex items-center gap-3.5 border border-amber-500/30">
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center font-black text-xl text-white shadow-sm">
-                BVC
+              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center font-black text-2xl text-white shadow-sm">
+                A
               </div>
               <div>
                 <p className="text-xs uppercase font-extrabold text-amber-400">Ankara Bağlıca</p>
@@ -48,7 +48,7 @@ export function AboutSection() {
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-bold uppercase tracking-wider">
               <Award className="w-3.5 h-3.5" />
-              <span>BVC Hikayesi & Tutkusu</span>
+              <span>Afiyetle Hikayesi & Tutkusu</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl font-black text-neutral-950 tracking-tight leading-tight">
@@ -59,7 +59,7 @@ export function AboutSection() {
             </h2>
 
             <p className="text-base text-neutral-600 leading-relaxed">
-              BVC olarak, Ankara Bağlıca'da yemek deneyimini sıradanlıktan çıkarıp sanata dönüştürüyoruz. 
+              Afiyetle olarak, Ankara Bağlıca'da yemek deneyimini sıradanlıktan çıkarıp sanata dönüştürüyoruz. 
               Günlük taze temin edilen sushi balıklarından, zırhla çekilen kuzu kebaplarına; 48 saat fermente taş fırın pizzalarından sıcak Antep fıstıklı tatlılara kadar her tabak şeflerimizin imzasını taşır.
             </p>
 

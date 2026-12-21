@@ -62,10 +62,10 @@ function MenuContent() {
         <div className="text-center max-w-2xl mx-auto space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-bold uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>BVC Bağlıca Gurme Seçkiler</span>
+            <span>Afiyetle Bağlıca Gurme Seçkiler</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-neutral-950 tracking-tight">
-            BVC Fine Dining & Sushi Menüsü
+            Afiyetle Fine Dining & Sushi Menüsü
           </h1>
           <p className="text-sm sm:text-base text-neutral-600">
             Taze sushi roll'larından kömür ateşinde dinlendirilmiş etlere, taş fırın lezzetlerinden lüks tatlılara kadar Ankara Bağlıca'da sofranıza geliyor.

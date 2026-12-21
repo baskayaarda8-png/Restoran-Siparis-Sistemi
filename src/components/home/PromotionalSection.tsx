@@ -15,7 +15,7 @@ export function PromotionalSection() {
             <span>Ayrıcalıklı Kampanyalar</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-black text-neutral-950 tracking-tight">
-            BVC Gurme Seçkileri & Fırsatlar
+            Afiyetle Gurme Seçkileri & Fırsatlar
           </h2>
           <p className="text-sm sm:text-base text-neutral-600 mt-2">
             Bağlıca'daki lüks fine dining ve sushi lezzetlerimizi avantajlı menülerle deneyimleyin.

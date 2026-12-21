@@ -5,9 +5,9 @@ import { Toaster } from "sonner";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "BVC | Fine Dining, Taze Sushi & Gurme Restoran - Ankara Bağlıca",
+  title: "Afiyetle | Fine Dining, Taze Sushi & Gurme Restoran - Ankara Bağlıca",
   description:
-    "BVC, Ankara Bağlıca'da usta şeflerden lüks lezzetler: Taze sushi roll'ları, Wagyu burgerler, zırh kebapları, taş fırın pizzalar ve el yapımı tatlılar. Hızlı VIP teslimat.",
+    "Afiyetle, Ankara Bağlıca'da usta şeflerden lüks lezzetler: Taze sushi roll'ları, Wagyu burgerler, zırh kebapları, taş fırın pizzalar ve el yapımı tatlılar. Hızlı VIP teslimat.",
 };
 
 export default function RootLayout({

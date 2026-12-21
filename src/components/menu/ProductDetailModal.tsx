@@ -223,7 +223,7 @@ export function ProductDetailModal({ product, isOpen, onClose }: ProductDetailMo
         {/* Special Instructions Note */}
         <div>
           <label htmlFor="instructions" className="block text-xs font-bold text-neutral-800 mb-1.5">
-            BVC Şefine Özel Not (İsteğe Bağlı)
+            Afiyetle Şefine Özel Not (İsteğe Bağlı)
           </label>
           <input
             id="instructions"

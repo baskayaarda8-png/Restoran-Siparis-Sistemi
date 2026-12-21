@@ -13,7 +13,7 @@ export function CategorySection() {
           <div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-extrabold uppercase tracking-wider mb-3">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>BVC Seçkin Menü</span>
+              <span>Afiyetle Seçkin Menü</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-black text-neutral-950 tracking-tight">
               Gurme Lezzet Kategorileri

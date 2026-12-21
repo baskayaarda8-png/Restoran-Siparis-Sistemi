@@ -75,17 +75,17 @@ export function Navbar() {
         )}
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          {/* Brand Logo: BVC */}
+          {/* Brand Logo: Afiyetle */}
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-neutral-900 via-neutral-950 to-neutral-900 border border-amber-500/30 flex items-center justify-center text-white shadow-md shadow-amber-500/10 group-hover:border-amber-400 transition-all duration-300 group-hover:scale-105">
-              <span className="font-black text-lg tracking-wider bg-gradient-to-r from-amber-400 via-orange-400 to-amber-300 bg-clip-text text-transparent">
-                BVC
+              <span className="font-black text-xl tracking-wider bg-gradient-to-r from-amber-400 via-orange-400 to-amber-300 bg-clip-text text-transparent">
+                A
               </span>
             </div>
             <div className="flex flex-col">
               <div className="flex items-center gap-1.5">
                 <span className="text-2xl font-black tracking-tight text-neutral-950 leading-none">
-                  BVC
+                  Afiyetle
                 </span>
                 <span className="h-1.5 w-1.5 rounded-full bg-amber-500" />
               </div>

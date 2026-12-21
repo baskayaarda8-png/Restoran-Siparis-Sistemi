@@ -46,10 +46,10 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-neutral-900 to-neutral-950 border border-amber-500/40 flex items-center justify-center text-white shadow-md">
-                <span className="font-black text-amber-400 tracking-wider text-base">BVC</span>
+                <span className="font-black text-amber-400 tracking-wider text-lg">A</span>
               </div>
               <span className="text-2xl font-black tracking-tight text-white">
-                BVC<span className="text-amber-500 font-black">.</span>
+                Afiyetle<span className="text-amber-500 font-black">.</span>
               </span>
             </Link>
             <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed">
@@ -73,7 +73,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/menu" className="hover:text-amber-400 transition-colors">
-                  BVC Gurme Menü
+                  Afiyetle Gurme Menü
                 </Link>
               </li>
               <li>
@@ -157,7 +157,7 @@ export function Footer() {
 
         {/* Bottom copyright */}
         <div className="mt-12 pt-8 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 gap-4">
-          <p>© {new Date().getFullYear()} BVC Restoran. Tüm hakları saklıdır. Bağlıca / Ankara.</p>
+          <p>© {new Date().getFullYear()} Afiyetle Restoran. Tüm hakları saklıdır. Bağlıca / Ankara.</p>
           <p className="flex items-center gap-1.5">
             <span>Ustalık ve tutkuyla sunulur</span>
             <Heart className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />

@@ -17,7 +17,7 @@ export function Testimonials() {
             Neden Bizi Tercih Ediyorlar?
           </h2>
           <p className="text-sm sm:text-base text-neutral-600 mt-2">
-            Binlerce gurme misafirimizin Gusto lezzetleri hakkındaki samimi düşünceleri.
+            Binlerce gurme misafirimizin Afiyetle lezzetleri hakkındaki samimi düşünceleri.
           </p>
         </div>
 

@@ -17,7 +17,7 @@ export function HeroSection() {
             {/* Pill Badge */}
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/95 border border-orange-200 shadow-sm text-xs font-bold text-neutral-800 animate-fade-in backdrop-blur-sm">
               <span className="flex h-2.5 w-2.5 rounded-full bg-amber-500 animate-pulse" />
-              <span className="text-orange-600 font-extrabold">BVC Fine Dining</span>
+              <span className="text-orange-600 font-extrabold">Afiyetle Fine Dining</span>
               <span className="text-neutral-300">|</span>
               <span className="flex items-center gap-1 text-neutral-600">
                 <MapPin className="w-3.5 h-3.5 text-amber-500" />
@@ -36,7 +36,7 @@ export function HeroSection() {
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-neutral-600 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-              BVC, Doğu'nun köklü ateş kültürünü Uzak Doğu'nun taze sushi zarafeti ve Akdeniz'in taş fırın tatlarıyla buluşturuyor. Özel kurye araçlarımızla sıcak ve taze olarak kapınızda.
+              Afiyetle, Doğu'nun köklü ateş kültürünü Uzak Doğu'nun taze sushi zarafeti ve Akdeniz'in taş fırın tatlarıyla buluşturuyor. Özel kurye araçlarımızla sıcak ve taze olarak kapınızda.
             </p>
 
             {/* Call to Actions with modern buttons */}
@@ -88,7 +88,7 @@ export function HeroSection() {
               <div className="relative w-full h-full rounded-[32px] overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=80"
-                  alt="BVC Fine Dining ve Taze Sushi"
+                  alt="Afiyetle Fine Dining ve Taze Sushi"
                   fill
                   priority
                   className="object-cover object-center transform hover:scale-105 transition-transform duration-700"

@@ -35,11 +35,11 @@ export function CartSummary() {
     e.preventDefault();
     const cleanCode = couponCode.trim().toUpperCase();
 
-    if (cleanCode === "BVC25" || cleanCode === "GUSTO25") {
+    if (cleanCode === "AFIYETLE25" || cleanCode === "BVC25" || cleanCode === "GUSTO25") {
       const discount = Math.round(subtotal * 0.25);
       setAppliedDiscount(discount);
-      setDiscountLabel("%25 BVC Özel İndirimi");
-      toast.success("BVC25 kuponu başarıyla uygulandı!", {
+      setDiscountLabel("%25 Afiyetle Özel İndirimi");
+      toast.success("AFIYETLE25 kuponu başarıyla uygulandı!", {
         description: `${formatCurrency(discount)} indirim kazandınız.`,
       });
     } else if (cleanCode === "BAGLICA" || cleanCode === "BEDAVATESLIM") {
@@ -48,7 +48,7 @@ export function CartSummary() {
       toast.success("Ücretsiz Bağlıca kurye kuponu uygulandı!");
     } else if (cleanCode) {
       toast.error("Geçersiz kupon kodu!", {
-        description: "Lütfen 'BVC25' veya 'BAGLICA' kodunu deneyin.",
+        description: "Lütfen 'AFIYETLE25' veya 'BAGLICA' kodunu deneyin.",
       });
     }
   };
@@ -129,7 +129,7 @@ export function CartSummary() {
             type="text"
             value={couponCode}
             onChange={(e) => setCouponCode(e.target.value)}
-            placeholder="İndirim Kodu (BVC25 / BAGLICA)"
+            placeholder="İndirim Kodu (AFIYETLE25 / BAGLICA)"
             className="w-full pl-9 pr-3 py-2.5 text-xs bg-neutral-50 rounded-xl border border-neutral-200 focus:outline-none focus:ring-2 focus:ring-primary/40"
           />
         </div>
