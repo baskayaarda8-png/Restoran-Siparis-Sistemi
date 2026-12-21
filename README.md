@@ -53,3 +53,7 @@ Ardından tarayıcınızda [http://localhost:3000](http://localhost:3000) adresi
 npm run build
 npm run start
 ```
+
+## Görsel Kaynakları
+
+Menü ve kategori görselleri Unsplash ve Wikimedia Commons'tan (Creative Commons / kamu malı lisanslı dosyalar) alınmıştır. Her ürün ve kategori için benzersiz bir görsel kullanılır; görsel adresleri `src/data/mock-data.ts` içindedir.
