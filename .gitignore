@@ -1,0 +1,23 @@
+﻿# bagimliliklar
+node_modules/
+
+# Next.js derleme ciktilari
+.next/
+out/
+
+# test ciktilari
+coverage/
+
+# ortam dosyalari
+.env
+.env*.local
+
+# sistem ve editor dosyalari
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# log ve gecici dosyalar
+npm-debug.log*
+*.tsbuildinfo
