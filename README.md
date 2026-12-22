@@ -48,6 +48,16 @@ npm run build
 npm run start
 ```
 
+Birim testlerini çalıştırmak için:
+
+```sh
+npm test
+```
+
+Testler [Vitest](https://vitest.dev/) ile yazılmıştır (26 test): sepete ekleme, aynı ürün ve ekstra
+birleştirme, adet değiştirme, ara toplam, teslimat ücreti eşiği (`src/store/useCartStore.test.ts`)
+ile para birimi biçimi ve sipariş numarası üretimi (`src/lib/utils.test.ts`).
+
 Sepet ve siparişleri sıfırlamak için tarayıcıda site verilerini (`localStorage`) temizlemek yeterlidir.
 
 ## Kullanım örneği

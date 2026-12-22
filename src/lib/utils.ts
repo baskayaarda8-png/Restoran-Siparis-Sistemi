@@ -6,14 +6,16 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 /**
- * Format a number as Turkish Lira currency: 250 -> 250 ₺ or 250,00 ₺
+ * Format a number as Turkish Lira currency: 250 -> ₺250, 137.5 -> ₺137,50
+ * Whole amounts have no decimals, fractional amounts always show two digits.
  */
 export function formatCurrency(amount: number): string {
+  const fractionDigits = Number.isInteger(amount) ? 0 : 2;
   return new Intl.NumberFormat("tr-TR", {
     style: "currency",
     currency: "TRY",
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 2,
+    minimumFractionDigits: fractionDigits,
+    maximumFractionDigits: fractionDigits,
   })
     .format(amount)
     .replace("TRY", "₺");
