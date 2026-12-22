@@ -91,7 +91,7 @@ ikincil `#64748B` (arduvaz gri). Para birimi Türk Lirası (₺), arayüz dili T
 ## Yapı
 
 Problem tanımı, UML diyagramları (sınıf, katman, sıra, durum) ve iş kuralları:
-[docs/MIMARI.md](docs/MIMARI.md).
+[docs/MIMARI.md](docs/MIMARI.md). Proje raporu: [docs/RAPOR.md](docs/RAPOR.md).
 
 ```text
 src/
